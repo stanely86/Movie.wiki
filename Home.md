@@ -2,8 +2,8 @@
 這是一份關於 Movie 這份專案的開發簡介，你可以在裡面找到該如何開發 / 維護這份專案。
 
 ## Table of contents
-
-[TOC]
+- TODO: using this to fill TOC 
+    - https://github.com/ekalinin/github-markdown-toc
 
 ## Quick Start
 > 如果你是第一次來到這個頁面，請從這裡開始熟悉
@@ -169,13 +169,6 @@ The templates in this pack help you create content you need as your documentatio
   </tr>
 </table>
 
-
-## Provide feedback on our templates
-Use our [feedback form](https://thegooddocsproject.dev/feedback/?template=Project%20README%20on%20Gitlab) if you would like to provide feedback on our templates. You could also [open an issue](https://gitlab.com/tgdp/templates/-/issues).
-
-
-## Contribute to our project
-See our [Contributing guide](CONTRIBUTING.md) for information about joining our community and contributing to the templates project.
 
 ## Reference
 - https://gitlab.com/tgdp/templates/
